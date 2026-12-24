@@ -1,0 +1,16 @@
+{
+  "name": "forge-training-2",
+  "version": "7.1.0-recovered-source",
+  "private": true,
+  "scripts": {
+    "test": "node tests.js",
+    "serve": "python3 -m http.server 8080",
+    "audit": "node audit-integration.js",
+    "test:strength": "node strength-program-tests.js",
+    "test:timer": "node timer-tests.js",
+    "test:smoke": "node acceptance-smoke.js",
+    "test:v71": "node v71-integration-test.js && node v71-contextual-test.js",
+    "test:all": "node tests.js && node strength-program-tests.js && node timer-tests.js && node acceptance-smoke.js && node v71-integration-test.js && node v71-contextual-test.js",
+    "test:original-v71": "node original-v71/engine.test.js && node original-v71/coach.test.js && node original-v71/profile.test.js"
+  }
+}

@@ -1,0 +1,1 @@
+V7.1 original constructor active. Completed V7.1 workouts preserve confirmed loads directly instead of reinterpreting them through the legacy load engine. Offline service worker includes original V7.1 library. Original V7.1 constructor algorithm unchanged.
